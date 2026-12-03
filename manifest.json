@@ -4,9 +4,9 @@
   "display": "standalone",
   "name": "Portfólio Web",
   "orientation": "any",
-  "scope": "/",
+  "scope": "./",
   "short_name": "Portfólio Web",
-  "start_url": "/",
+  "start_url": "./index.html",
   "theme_color": "#000000",
   "lang": "pt",
   "categories": [
@@ -19,5 +19,17 @@
     "networking",
     "social",
     "social networking"
+  ],
+  "icons": [
+    {
+      "src": "img/launchericon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/launchericon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }
