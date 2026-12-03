@@ -1,0 +1,23 @@
+{
+  "background_color": "#000000",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Portfólio Web",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Portfólio Web",
+  "start_url": "/",
+  "theme_color": "#000000",
+  "lang": "pt",
+  "categories": [
+    "design",
+    "developer",
+    "developer tools",
+    "development",
+    "graphics &amp; design",
+    "network",
+    "networking",
+    "social",
+    "social networking"
+  ]
+}
