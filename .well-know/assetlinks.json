@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "MyApp.Portfolio",
+        "sha256_cert_fingerprints": ["25:9D:25:30:26:38:15:7E:F1:A4:5A:2A:69:82:11:56:ED:F5:52:AB:2E:17:C6:CB:7E:7D:80:09:90:B3:7E:5E"]
+      }
+    }]
